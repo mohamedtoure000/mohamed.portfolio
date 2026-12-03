@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Toure | IT &amp; AI Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">MT<span>.dev</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <p class="badge">Available for IT, Systems &amp; AI Engineering Roles</p>
+        <h1>Hi, I'm <span class="highlight">Mohamed Toure</span></h1>
+        <p class="subtitle">
+          Analyst Programmer &amp; Certified AI Technical Practitioner building reliable systems, automated workflows, and modern web solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          Based in Philadelphia, PA, I combine a background in Analyst Programming with hands-on IT infrastructure and AI technical implementation. I focus on bridging technical support, automation, and software development to solve real-world operational problems.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <h2>Technical Stack &amp; Credentials</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>IT &amp; Infrastructure</h3>
+            <ul>
+              <li>System Administration &amp; Troubleshooting</li>
+              <li>Networking Fundamentals &amp; Security</li>
+              <li>Linux &amp; Windows Server Environments</li>
+              <li>Cloud Concepts (AWS)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Development &amp; Automation</h3>
+            <ul>
+              <li>HTML5, CSS3, JavaScript (ES6+)</li>
+              <li>Python &amp; Scripting</li>
+              <li>Git &amp; GitHub Workflows</li>
+              <li>AI Workflow &amp; Prompt Engineering</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Education &amp; Certifications</h3>
+            <ul>
+              <li><strong>Cisco AiTech</strong> – AI Technical Practitioner</li>
+              <li><strong>A.S. in Analyst Programming</strong></li>
+              <li><strong>Per Scholas</strong> – IT Training Cohort</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="it">IT &amp; Systems</button>
+            <button class="filter-btn" data-filter="ai">AI &amp; Automation</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+          </div>
+        </div>
+
+        <div class="grid-3" id="project-grid">
+          <article class="card project-card" data-category="ai">
+            <span class="tag">AI &amp; Automation</span>
+            <h3>Deadline &amp; Workflow Planner</h3>
+            <p>A personal productivity system utilizing backward planning and automated daily reminders.</p>
+            <a href="https://github.com/mohamedtoure000" target="_blank" rel="noopener" class="card-link">View Code &rarr;</a>
+          </article>
+
+          <article class="card project-card" data-category="it">
+            <span class="tag">IT &amp; Systems</span>
+            <h3>Network Diagnostics Toolkit</h3>
+            <p>Command-line scripts for automating latency checks, DNS resolution tests, and system health logs.</p>
+            <a href="https://github.com/mohamedtoure000" target="_blank" rel="noopener" class="card-link">View Code &rarr;</a>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <span class="tag">Web Dev</span>
+            <h3>Responsive Portfolio Site</h3>
+            <p>A fast, accessible single-page portfolio built with semantic HTML, CSS Grid, and vanilla JS.</p>
+            <a href="https://github.com/mohamedtoure000/mohamed.portfolio" target="_blank" rel="noopener" class="card-link">View Repo &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+      <div class="container contact-box">
+        <h2>Let's Connect</h2>
+        <p>Interested in collaborating or discussing an IT or AI role? Reach out directly or connect on GitHub.</p>
+        <div class="hero-actions">
+          <a href="mailto:your.email@example.com" class="btn primary">Email Me</a>
+          <a href="https://github.com/mohamedtoure000" target="_blank" rel="noopener" class="btn secondary">GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Mohamed Toure. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
